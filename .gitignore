@@ -1,0 +1,17 @@
+.gradle/
+.gradle-home/
+build/
+.idea/
+.kotlin/
+local.properties
+*.jks
+*.keystore
+*.apk
+
+# Only for the development on the original computer
+/KONZEPT.md
+/tools/
+/UP-Signieren.ps1
+/art/entwuerfe/
+/art/logo-original.webp
+/release/

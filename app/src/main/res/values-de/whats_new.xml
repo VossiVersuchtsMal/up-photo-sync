@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="changes_1_0_0">
+        <item>Erste öffentliche Version</item>
+        <item>Kopiert Fotos und Videos vom Handy auf deinen PhotoPrism-Server und löscht dabei nichts</item>
+        <item>Du wählst den Zielordner auf dem Server und die Ordner auf dem Handy</item>
+        <item>Automatischer Upload: sofort, in Abständen oder täglich, auf Wunsch nur im WLAN oder beim Laden</item>
+        <item>Übersicht aller Ordner im Sync, bei Problemen mit Grund</item>
+        <item>Zeigt, ob der Server erreichbar ist</item>
+        <item>http im Heimnetz und https, selbst signierte Zertifikate nach deiner Bestätigung</item>
+        <item>Hell, Dunkel und vier Farbprofile; das App-Symbol wechselt mit</item>
+    </string-array>
+</resources>

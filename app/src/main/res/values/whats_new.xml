@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="changes_1_0_0">
+        <item>First public version</item>
+        <item>Copies photos and videos from the phone to your PhotoPrism server and deletes nothing</item>
+        <item>You choose the target folder on the server and the folders on the phone</item>
+        <item>Automatic upload: at once, at intervals or daily, optionally only on Wi-Fi or while charging</item>
+        <item>Overview of all synchronised folders, with the reason for problems</item>
+        <item>Shows whether the server is reachable</item>
+        <item>http in the home network and https, self-signed certificates after you confirm them</item>
+        <item>Light, dark and four colour profiles; the app icon follows</item>
+    </string-array>
+</resources>
