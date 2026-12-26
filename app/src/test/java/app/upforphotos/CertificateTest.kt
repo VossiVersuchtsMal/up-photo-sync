@@ -128,7 +128,8 @@ class CertificateTest {
             }
             throw AssertionError("no answer")
         }
-        val home = start("home")
+        // With a fixed port from the start, Linux allows the renewed server to take it over at once.
+        val home = start("home", java.net.ServerSocket(0).use { it.localPort })
         val address = home.address.toString()
 
         val first = result { model.testConnection(address, "anna", "geheim") } as TestState.Asking
